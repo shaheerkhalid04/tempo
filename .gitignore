@@ -1,0 +1,13 @@
+node_modules/
+client/dist/
+.env
+.env.local
+.env*.local
+local.db*
+.vercel/
+*.log
+
+# Planning notes kept on this computer only
+CLAUDE.md
+PROMPT.md
+docs/*.docx
