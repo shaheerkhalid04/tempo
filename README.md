@@ -4,6 +4,47 @@ Plan. Focus. Breathe. A deadline planner for students that also keeps an eye on 
 
 Tempo is a planning and self-reflection tool. It does not give medical or mental health advice.
 
+Live site: https://tempo-eight-ashy.vercel.app
+
+## Group members
+
+* Shaheer Khalid
+* Rameen Zafar
+
+## Screenshots
+
+All screenshots use the demo data from `npm run seed`.
+
+### Login and signup
+
+![Login page](docs/screenshots/01-login.png)
+
+![Signup page](docs/screenshots/02-signup.png)
+
+### Dashboard
+
+![Dashboard with Today's Top 3, calendar, study streak and upcoming deadlines](docs/screenshots/03-dashboard.png)
+
+### Study planner
+
+![Planner with type tabs, task list and Pomodoro timer](docs/screenshots/04-planner.png)
+
+### Stress check-in
+
+![Daily stress check-in and the last 30 days](docs/screenshots/05-stress-checkin.png)
+
+### Analytics
+
+![Progress totals, stress trend, subject progress and weekly workload](docs/screenshots/06-analytics.png)
+
+### Settings
+
+![Courses, profile and password settings](docs/screenshots/07-settings.png)
+
+### On a phone
+
+<img src="docs/screenshots/08-mobile-dashboard.png" alt="Dashboard on a phone screen" width="300">
+
 ## Features
 
 * Accounts with signup, login and logout
